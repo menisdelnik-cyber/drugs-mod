@@ -1,0 +1,15 @@
+{
+ "criteria": {
+  "use": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": "drugs:weed"
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "drugs:use/weed"
+ }
+}

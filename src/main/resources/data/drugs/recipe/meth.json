@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:spider_eye"
+  },
+  {
+   "item": "minecraft:rotten_flesh"
+  },
+  {
+   "item": "minecraft:poppy"
+  },
+  {
+   "item": "minecraft:glass_bottle"
+  }
+ ],
+ "result": {
+  "id": "drugs:meth",
+  "count": 1
+ }
+}

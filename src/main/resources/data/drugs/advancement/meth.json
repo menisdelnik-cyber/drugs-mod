@@ -1,0 +1,15 @@
+{
+ "criteria": {
+  "use": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": "drugs:meth"
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "drugs:use/meth"
+ }
+}
